@@ -53,16 +53,17 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 ### Power BI — Bank Loan Analysis Dashboard
 
-<div align="center">
-
-<img src="![Uploading Power.Bi-Dashboard.png…]()
-"/>
-
-</div>
-
-### Tableau — Bank Loan Analysis Dashboard
+## Dashboard Preview
 
 <div align="center">
+
+### Power BI Dashboard
+
+<img src="Screenshots/PowerBI_Dashboard.png" width="100%" alt="Power BI Dashboard"/>
+
+<br><br>
+
+### Tableau Dashboard
 
 <img src="Screenshots/Tableau_Dashboard.png" width="100%" alt="Tableau Dashboard"/>
 
