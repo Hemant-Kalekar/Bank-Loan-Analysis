@@ -142,8 +142,23 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 ## 08 | Project Structure
 
-text Bank-Loan-Analysis/ ├── Dashboard.img/ │ ├── Power.Bi-Dashboard.png │ ├── Tableau.Dashboard.png │ └── Excel.Dashboard.png ├── bank_analytics.sql ├── project.pbix ├── tableau dashboard1.twbx └── README.md
+```text
 
+Bank-Loan-Analysis/
+├── Dashboard.img/
+│   ├── Power.Bi-Dashboard.png
+│   ├── Tableau.Dashboard.png
+│   └── Excel.Dashboard.png
+|
+|── README.md
+|
+├── bank_analytics.sql
+|
+├── project.pbix
+|
+└── tableau dashboard1.twbx
+
+```
 
 ## 09 | What I Learned
 
