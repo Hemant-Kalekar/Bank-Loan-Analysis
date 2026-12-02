@@ -111,6 +111,7 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 </details>
 
+
 ## 07 | Project Workflow
 
 <div align="center">
@@ -141,10 +142,9 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 ## 08 | Project Structure
 
-```text
 Bank-Loan-Analysis/
 
-  ├── Dashboard.img/  \
+  ├── Dashboard.img
   │   ├── Power.Bi-Dashboard.png
   |   |
   │   ├── Tableau.Dashboard.png
