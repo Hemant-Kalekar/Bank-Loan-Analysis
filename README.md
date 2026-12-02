@@ -64,7 +64,12 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 ### Tableau Dashboard
 
-<img src="Dashboard.img/Tableau_Dashboard.png" width="100%" alt="Tableau Dashboard"/>
+<img src="Dashboard.img/Tableau.Dashboard.png" width="100%" alt="Tableau Dashboard"/>
+
+<br><br>
+### Excel Dashboard
+
+<img src="Dashboard.img/Excel.Dashboard.png" width="100%" alt="Excel Dashboard"/>
 
 </div>
 
