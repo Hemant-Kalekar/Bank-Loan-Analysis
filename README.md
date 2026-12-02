@@ -144,20 +144,20 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 Bank-Loan-Analysis/
 
-  ├── Dashboard.img
-  │   ├── Power.Bi-Dashboard.png
-  |   |
-  │   ├── Tableau.Dashboard.png
-  |   |
-  │   └── Excel.Dashboard.png
-  |
-  ├── bank_analytics.sql
-  |
-  ├── project.pbix
-  |
-  ├── tableau dashboard1.twbx
-  |
-  └── README.md
+Bank-Loan-Analysis/
+│
+├── Dashboard/
+│   ├── PowerBI_Dashboard.png
+│   ├── Tableau_Dashboard.png
+│   └── Excel_Dashboard.png
+│
+├── bank_analytics.sql
+│
+├── project.pbix
+│
+├── tableau_dashboard.twbx
+│
+└── README.md
 
 
 ## 09 | What I Learned
