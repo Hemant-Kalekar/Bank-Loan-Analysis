@@ -59,7 +59,9 @@ The objective is to identify loan trends, monitor key performance indicators (KP
 
 ### Power BI Dashboard
 
-<img src="Screenshots/PowerBI_Dashboard.png" width="100%" alt="Power BI Dashboard"/>
+<img src="Screenshots/![Uploading Power.Bi-Dashboard.png…]()
+" width="100%" alt="Power BI Dashboard"/>
+
 
 <br><br>
 
